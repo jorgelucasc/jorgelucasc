@@ -58,4 +58,4 @@
   **Tecnologias:** Ruby · Cucumber · HTTParty · RSpec · JSON Schema · Allure
   
   ## Contato
-  [LinkedIn](jorge-lucas-qa) · [E-mail](mailto:jorge.lucas_qa@hotmail.com)
+  [LinkedIn](https://www.linkedin.com/in/jorge-lucas-qa/)· [E-mail](mailto:jorge.lucas_qa@hotmail.com)
