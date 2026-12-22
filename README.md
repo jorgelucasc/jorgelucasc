@@ -1,7 +1,11 @@
  # Olá, eu sou o Jorge Lucas - RECIFE/PE 👋
   
-  **QA Engineer | Automação de Testes E2E e API**
+  **Analista de Testes | Automação E2E e API**
   Automatizo testes de sistemas web para entregar versões com mais segurança e menos retrabalho manual.
+
+  ## Formação
+  - 🎓 **Pós-graduação em Testes Ágeis** · Uninassau, Recife/PE
+  - 🎓 **Graduação em Análise e Desenvolvimento de Sistemas (ADS)** · Uninassau, Recife/PE
   
   ## O que eu faço
   - Automação de testes end-to-end com **Playwright** e **JavaScript**
