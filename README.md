@@ -39,7 +39,7 @@
   ## Em estudo: automação de testes de API (Ruby + Cucumber)
   
   Estou aprendendo automação de testes de API analisando e executando uma suíte BDD de um projeto corporativo,
-  desenvolvida pela equipe de QA. Código privado, **não sou o autor**.
+  desenvolvida pela equipe de QA.
   
   **O que a suíte faz**
   - Testes de integração REST cobrindo 27 módulos
