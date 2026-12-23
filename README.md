@@ -27,24 +27,22 @@
   ### Automação E2E de um sistema web de gestão de transporte (TMS/ERP)
   Suíte de testes de regressão para um sistema com centenas de telas e fluxos fiscais e financeiros.
   
-  - **239 casos de teste automatizados** em 27 specs
+  - **239 casos de teste automatizados** em 27 specs <projeto corporativo>
   - **198 casos** no regressivo de acesso às telas: validam HTTP, erros de SQL/servidor e título de cada tela
-  - Fluxos cobertos: orçamento, coleta, CT-e, nota fiscal, ADV, fatura/boleto, cadastros e relatórios
+  - Fluxos cobertos: Várias telas de cadastros e relatórios
   - Validação de **impressão em PDF** (DACTE, minuta, fatura, boleto e outros) com detecção de erro na geração
   - Pipeline no **AWS CodeBuild** com relatório Allure publicado a cada execução
   - Sessão autenticada reutilizável, multi-ambiente (QA, homologação, produção) e testes sem esperas fixas
   
   **Tecnologias:** Playwright · JavaScript (ESM) · Allure · Faker · AWS CodeBuild · S3
-  
-  > Código-fonte privado (projeto corporativo).
-  
+    
   ## Em estudo: automação de testes de API (Ruby + Cucumber)
   
   Estou aprendendo automação de testes de API analisando e executando uma suíte BDD de um projeto corporativo,
   desenvolvida pela equipe de QA. Código privado, **não sou o autor**.
   
   **O que a suíte faz**
-  - Testes de integração REST cobrindo 27 módulos (cliente, veículo, motorista, conhecimento, contas a receber, NFS-e, estoque e outros)
+  - Testes de integração REST cobrindo 27 módulos
   - Cenários em **BDD/Gherkin**, com cerca de 126 definições de cenário em 66 features
   - Validação de contrato das respostas com **JSON Schema** (45 schemas)
   - Dois modos de autenticação, execução multi-ambiente e massa de dados externalizada em YAML
